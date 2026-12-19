@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="image_d9253c22.jpg" alt="Bannière WebSite LM" width="100%" />
+  <img src="Dépannage, Création Web et Formation.png" alt="Bannière WebSite LM" width="100%" />
 </div>
 
 
